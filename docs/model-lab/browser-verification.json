@@ -1,0 +1,19 @@
+{
+  "url": "http://127.0.0.1:5180/apex-formula-lab-AI/#model-lab",
+  "desktop": {
+    "width": 1440,
+    "height": 1000
+  },
+  "mobile": {
+    "width": 390,
+    "height": 844
+  },
+  "stages": 5,
+  "testDots": 2452,
+  "histogramBins": 24,
+  "graphs": 6,
+  "retest": "exact saved predictions",
+  "controls": "driver, year, trace, grouping, presentation",
+  "errorRecovery": true,
+  "errors": []
+}

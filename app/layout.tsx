@@ -3,6 +3,7 @@ import "./globals.css";
 import "./research.css";
 import "./atlas.css";
 import "./workflow.css";
+import "./model-lab.css";
 
 export const metadata: Metadata = {
   title: "APEX / Formula Lab",

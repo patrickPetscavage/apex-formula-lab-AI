@@ -104,3 +104,7 @@ Trajectory controls are in Track. Select Optimized racing line, or Editable traj
 ## Build 2B
 
 See docs/BUILD-2B.md for new physics, bounded lap-time search, telemetry, A/B modes, validation and limitations. The default line now uses the optimization worker. Baselines are named snapshots saved in browser storage. Old setup JSON fills new fields with defaults; old 12-control trajectories remain supported.
+## Model Lab for data-science presentations
+
+Open [Model Lab](https://patrickpetscavage.github.io/apex-formula-lab-AI/#model-lab) to inspect real dataset splits, regression coefficients, held-out testing graphs and a step-by-step prediction calculation. See [the walkthrough and verification notes](docs/MODEL_LAB.md). The section presents the baseline's stronger held-out result explicitly.
+
