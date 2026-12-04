@@ -1,0 +1,21 @@
+{
+  "timings": [
+    {
+      "circuit": "spa",
+      "timing": {
+        "frames": 90,
+        "medianMs": 16.69999999999709,
+        "p95Ms": 16.799999999999272
+      }
+    },
+    {
+      "circuit": "suzuka",
+      "timing": {
+        "frames": 90,
+        "medianMs": 16.69999999999709,
+        "p95Ms": 16.900000000001455
+      }
+    }
+  ],
+  "errors": []
+}

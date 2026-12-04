@@ -11,6 +11,9 @@ with ZipFile(out,'w',ZIP_DEFLATED) as z:
         for name in sorted(files):
             p=Path(directory)/name
             rel=p.relative_to(root)
+            # Visual QA captures stay in GitHub; keep the portable source download compact.
+            if rel.parts[:2] == ('docs', 'verification') and name.lower().endswith(('.png', '.webm', '.mp4')):
+                continue
             if p==out or name.endswith(('.tsbuildinfo','.pyc','.pem')) or name.startswith('.env'):
                 continue
             z.write(p,Path('apex-formula-lab')/rel)

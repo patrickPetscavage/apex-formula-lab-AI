@@ -1,10 +1,38 @@
-{
-  "before": 152,
-  "after": 32,
-  "dimensionsMetres": {
-    "x": 1.905,
-    "y": 1.059000004529953,
-    "z": 5.019999980926514
+[
+  {
+    "vehicle": "sf26",
+    "ghost": false,
+    "before": 152,
+    "after": 32,
+    "wheelSteeringSpinAndSuspension": true,
+    "carbonTexture": false,
+    "vertexColors": false
   },
-  "wheelAnimation": true
-}
+  {
+    "vehicle": "sf26",
+    "ghost": true,
+    "before": 152,
+    "after": 28,
+    "wheelSteeringSpinAndSuspension": true,
+    "carbonTexture": false,
+    "vertexColors": false
+  },
+  {
+    "vehicle": "f2004",
+    "ghost": false,
+    "before": 114,
+    "after": 45,
+    "wheelSteeringSpinAndSuspension": true,
+    "carbonTexture": true,
+    "vertexColors": true
+  },
+  {
+    "vehicle": "f2004",
+    "ghost": true,
+    "before": 114,
+    "after": 36,
+    "wheelSteeringSpinAndSuspension": true,
+    "carbonTexture": true,
+    "vertexColors": true
+  }
+]

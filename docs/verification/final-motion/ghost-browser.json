@@ -1,0 +1,48 @@
+{
+  "base": "http://127.0.0.1:5180/apex-formula-lab-AI/",
+  "report": [
+    {
+      "circuit": "spa",
+      "ghosts": 3,
+      "cameras": 5,
+      "rates": [
+        1,
+        4,
+        16,
+        64
+      ],
+      "pitAndLapBoundarySeeks": true,
+      "map": true,
+      "mobile": true
+    },
+    {
+      "circuit": "suzuka",
+      "ghosts": 3,
+      "cameras": 5,
+      "rates": [
+        1,
+        4,
+        16,
+        64
+      ],
+      "pitAndLapBoundarySeeks": true,
+      "map": true,
+      "mobile": true
+    },
+    {
+      "circuit": "monza",
+      "ghosts": 3,
+      "cameras": 5,
+      "rates": [
+        1,
+        4,
+        16,
+        64
+      ],
+      "pitAndLapBoundarySeeks": true,
+      "map": true,
+      "mobile": true
+    }
+  ],
+  "errors": []
+}

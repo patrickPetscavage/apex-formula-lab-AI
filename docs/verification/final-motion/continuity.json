@@ -1,0 +1,234 @@
+[
+  {
+    "id": "suzuka",
+    "minFootprintMarginMetres": 3.4197166191545207,
+    "maxRenderDeviationMetres": 0.17155355705054667,
+    "maxVerticalDeviationMetres": 0.0019174968711581641,
+    "maxHeadingJump": 2.0436608383356258e-7,
+    "maxSteerJump": 4.7227646925163125e-8
+  },
+  {
+    "id": "monza",
+    "minFootprintMarginMetres": 3.4411933843100466,
+    "maxRenderDeviationMetres": 0.2710535806312052,
+    "maxVerticalDeviationMetres": 0,
+    "maxHeadingJump": 2.855957927927477e-7,
+    "maxSteerJump": 7.343430219464153e-8
+  },
+  {
+    "id": "spa",
+    "minFootprintMarginMetres": 3.9813914318325296,
+    "maxRenderDeviationMetres": 0.30082185228442354,
+    "maxVerticalDeviationMetres": 0.010343556180934854,
+    "maxHeadingJump": 3.8469180019262694e-7,
+    "maxSteerJump": 8.616137664452239e-8
+  },
+  {
+    "id": "atlas:melbourne",
+    "minFootprintMarginMetres": 3.5321738705316013,
+    "maxRenderDeviationMetres": 0.6071004938691855,
+    "maxVerticalDeviationMetres": 0.023044845727573815,
+    "maxHeadingJump": 7.221264735068899e-7,
+    "maxSteerJump": 1.4024434145942788e-7
+  },
+  {
+    "id": "atlas:shanghai",
+    "minFootprintMarginMetres": 4.143779017223807,
+    "maxRenderDeviationMetres": 0.4843889175722979,
+    "maxVerticalDeviationMetres": 0.02045767083474348,
+    "maxHeadingJump": 3.3571035665258547e-7,
+    "maxSteerJump": 7.423157129954339e-8
+  },
+  {
+    "id": "atlas:suzuka",
+    "minFootprintMarginMetres": 4.451619875539568,
+    "maxRenderDeviationMetres": 0.32574375173479125,
+    "maxVerticalDeviationMetres": 0.043161251257171074,
+    "maxHeadingJump": 2.861900938455619e-7,
+    "maxSteerJump": 6.856237198468729e-8
+  },
+  {
+    "id": "atlas:miami",
+    "minFootprintMarginMetres": 4.093879656429491,
+    "maxRenderDeviationMetres": 0.47687302566860224,
+    "maxVerticalDeviationMetres": 0.020913691828206085,
+    "maxHeadingJump": 3.839717273024235e-7,
+    "maxSteerJump": 9.351420801259613e-8
+  },
+  {
+    "id": "atlas:montreal",
+    "minFootprintMarginMetres": 4.296956360957383,
+    "maxRenderDeviationMetres": 0.37680465800972573,
+    "maxVerticalDeviationMetres": 0.029922009407886918,
+    "maxHeadingJump": 3.199390437025329e-7,
+    "maxSteerJump": 1.0513006714479856e-7
+  },
+  {
+    "id": "atlas:monaco",
+    "minFootprintMarginMetres": 3.2758941824462533,
+    "maxRenderDeviationMetres": 0.7956569990922056,
+    "maxVerticalDeviationMetres": 0.17422887021498923,
+    "maxHeadingJump": 8.861597928788713e-7,
+    "maxSteerJump": 2.2001842925334358e-7
+  },
+  {
+    "id": "atlas:barcelona",
+    "minFootprintMarginMetres": 4.613818193106596,
+    "maxRenderDeviationMetres": 0.1914226284983108,
+    "maxVerticalDeviationMetres": 0.053888138854681245,
+    "maxHeadingJump": 3.0432338515851143e-7,
+    "maxSteerJump": 7.404824285683898e-8
+  },
+  {
+    "id": "atlas:spielberg",
+    "minFootprintMarginMetres": 4.350806883636117,
+    "maxRenderDeviationMetres": 0.39136000767134893,
+    "maxVerticalDeviationMetres": 0.08053428250502748,
+    "maxHeadingJump": 3.2994213744474976e-7,
+    "maxSteerJump": 7.194170811852807e-8
+  },
+  {
+    "id": "atlas:silverstone",
+    "minFootprintMarginMetres": 4.498141403244235,
+    "maxRenderDeviationMetres": 0.272041591616449,
+    "maxVerticalDeviationMetres": 0.012699771379773739,
+    "maxHeadingJump": 2.6423316001888963e-7,
+    "maxSteerJump": 5.767213260426951e-8
+  },
+  {
+    "id": "atlas:spa",
+    "minFootprintMarginMetres": 4.271363826958348,
+    "maxRenderDeviationMetres": 0.40356221134207193,
+    "maxVerticalDeviationMetres": 0.09608540253093167,
+    "maxHeadingJump": 3.0503532144621204e-7,
+    "maxSteerJump": 7.678187993742647e-8
+  },
+  {
+    "id": "atlas:hungaroring",
+    "minFootprintMarginMetres": 4.534964040988973,
+    "maxRenderDeviationMetres": 0.27700793694008774,
+    "maxVerticalDeviationMetres": 0.04222006907912146,
+    "maxHeadingJump": 2.5267259162742306e-7,
+    "maxSteerJump": 7.283416780345768e-8
+  },
+  {
+    "id": "atlas:zandvoort",
+    "minFootprintMarginMetres": 4.404543295833735,
+    "maxRenderDeviationMetres": 0.3378115129851217,
+    "maxVerticalDeviationMetres": 0.022919171315857412,
+    "maxHeadingJump": 2.693293055244794e-7,
+    "maxSteerJump": 5.3097042096439395e-8
+  },
+  {
+    "id": "atlas:monza",
+    "minFootprintMarginMetres": 4.28255284076063,
+    "maxRenderDeviationMetres": 0.41166007074623884,
+    "maxVerticalDeviationMetres": 0.023026208360326095,
+    "maxHeadingJump": 2.8949757835405876e-7,
+    "maxSteerJump": 7.687624699846685e-8
+  },
+  {
+    "id": "atlas:madrid",
+    "minFootprintMarginMetres": 3.5051311682173525,
+    "maxRenderDeviationMetres": 0.6642215353948877,
+    "maxVerticalDeviationMetres": 0.02418977139031142,
+    "maxHeadingJump": 7.649568878331792e-7,
+    "maxSteerJump": 2.2834744262123507e-7
+  },
+  {
+    "id": "atlas:baku",
+    "minFootprintMarginMetres": 3.389593702793432,
+    "maxRenderDeviationMetres": 0.7791861414146176,
+    "maxVerticalDeviationMetres": 0.03921062938929509,
+    "maxHeadingJump": 7.266985591058983e-7,
+    "maxSteerJump": 1.9967038156210037e-7
+  },
+  {
+    "id": "atlas:sepang",
+    "minFootprintMarginMetres": 4.4690011313921225,
+    "maxRenderDeviationMetres": 0.29556180040944824,
+    "maxVerticalDeviationMetres": 0.02294284947931846,
+    "maxHeadingJump": 3.567791244662999e-7,
+    "maxSteerJump": 8.948033539124545e-8
+  },
+  {
+    "id": "atlas:singapore",
+    "minFootprintMarginMetres": 3.1179694228881316,
+    "maxRenderDeviationMetres": 0.7389493768458496,
+    "maxVerticalDeviationMetres": 0.07692447894250165,
+    "maxHeadingJump": 0.0000014389268567782665,
+    "maxSteerJump": 2.8172296745454517e-7
+  },
+  {
+    "id": "atlas:austin",
+    "minFootprintMarginMetres": 4.315929187630912,
+    "maxRenderDeviationMetres": 0.3837141665094528,
+    "maxVerticalDeviationMetres": 0.03923955440545157,
+    "maxHeadingJump": 2.9639180088025796e-7,
+    "maxSteerJump": 8.207957839009156e-8
+  },
+  {
+    "id": "atlas:mexico",
+    "minFootprintMarginMetres": 4.260367163032126,
+    "maxRenderDeviationMetres": 0.3934761691525339,
+    "maxVerticalDeviationMetres": 0.03338696894799176,
+    "maxHeadingJump": 3.655153950621326e-7,
+    "maxSteerJump": 8.683647077789569e-8
+  },
+  {
+    "id": "atlas:interlagos",
+    "minFootprintMarginMetres": 4.605682395206722,
+    "maxRenderDeviationMetres": 0.22798090766019333,
+    "maxVerticalDeviationMetres": 0.035401385762597215,
+    "maxHeadingJump": 2.44493760164638e-7,
+    "maxSteerJump": 7.834224210719401e-8
+  },
+  {
+    "id": "atlas:las-vegas",
+    "minFootprintMarginMetres": 3.1155589796287235,
+    "maxRenderDeviationMetres": 0.8342665370664981,
+    "maxVerticalDeviationMetres": 0.055725815962899716,
+    "maxHeadingJump": 0.000002530580467396959,
+    "maxSteerJump": 3.0226550384870876e-7
+  },
+  {
+    "id": "atlas:lusail",
+    "minFootprintMarginMetres": 4.744591286853017,
+    "maxRenderDeviationMetres": 0.14907446017873888,
+    "maxVerticalDeviationMetres": 0.012484367590466228,
+    "maxHeadingJump": 2.3719002628652675e-7,
+    "maxSteerJump": 6.366648647171402e-8
+  },
+  {
+    "id": "atlas:yas-marina",
+    "minFootprintMarginMetres": 4.144841197510017,
+    "maxRenderDeviationMetres": 0.48073353405999614,
+    "maxVerticalDeviationMetres": 0.02158209999626093,
+    "maxHeadingJump": 3.3161902956990724e-7,
+    "maxSteerJump": 7.345499124233879e-8
+  },
+  {
+    "id": "suzuka optimized",
+    "minFootprintMarginMetres": 0.3595808430640508,
+    "maxRenderDeviationMetres": 0.18782477685762355,
+    "maxVerticalDeviationMetres": 0.0017558805228858887,
+    "maxHeadingJump": 1.9637419179652227e-7,
+    "maxSteerJump": 4.955939554227018e-8
+  },
+  {
+    "id": "monza optimized",
+    "minFootprintMarginMetres": 0.2239341748248478,
+    "maxRenderDeviationMetres": 0.308010461749069,
+    "maxVerticalDeviationMetres": 0,
+    "maxHeadingJump": 2.671589345304426e-7,
+    "maxSteerJump": 6.329291356819977e-8
+  },
+  {
+    "id": "spa optimized",
+    "minFootprintMarginMetres": 0.8184162573763851,
+    "maxRenderDeviationMetres": 0.37935778772147705,
+    "maxVerticalDeviationMetres": 0.011097744047624758,
+    "maxHeadingJump": 3.1596336302897043e-7,
+    "maxSteerJump": 7.00217039281692e-8
+  }
+]

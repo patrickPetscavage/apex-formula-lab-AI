@@ -1,0 +1,62 @@
+{
+  "browser": "158.0.8127.91",
+  "base": "http://127.0.0.1:5180/apex-formula-lab-AI/",
+  "report": [
+    {
+      "view": "main F2004",
+      "circuit": "suzuka",
+      "cameras": 4,
+      "rates": [
+        1,
+        4
+      ],
+      "timing": {
+        "frames": 90,
+        "median": 16.700000000000728,
+        "p95": 33.30000000000291
+      },
+      "metrics": "23.8 ms/frame · 139 draws · 509k triangles · 9 textures",
+      "hud": "SPEED\n283km/h\nLAP TIME\n0:36.279\nLATERAL\n1.78g\nLONGITUDINAL\n0.41g"
+    },
+    {
+      "view": "main F2004",
+      "circuit": "spa",
+      "cameras": 4,
+      "rates": [
+        1,
+        4
+      ],
+      "timing": {
+        "frames": 90,
+        "median": 16.69999999999709,
+        "p95": 33.400000000001455
+      },
+      "metrics": "20.0 ms/frame · 163 draws · 519k triangles · 9 textures",
+      "hud": "SPEED\n99km/h\nLAP TIME\n0:41.548\nLATERAL\n2.03g\nLONGITUDINAL\n0.06g"
+    },
+    {
+      "view": "main F2004",
+      "circuit": "monza",
+      "cameras": 4,
+      "rates": [
+        1,
+        4
+      ],
+      "timing": {
+        "frames": 90,
+        "median": 16.69999999999709,
+        "p95": 33.30000000000291
+      },
+      "metrics": "20.3 ms/frame · 139 draws · 503k triangles · 9 textures",
+      "hud": "SPEED\n210km/h\nLAP TIME\n0:40.653\nLATERAL\n0.02g\nLONGITUDINAL\n1.21g"
+    },
+    {
+      "view": "main mobile",
+      "geometry": {
+        "width": 390,
+        "scroll": 390
+      }
+    }
+  ],
+  "errors": []
+}

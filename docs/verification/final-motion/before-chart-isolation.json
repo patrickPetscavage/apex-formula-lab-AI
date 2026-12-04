@@ -1,0 +1,62 @@
+{
+  "browser": "158.0.8127.91",
+  "base": "http://127.0.0.1:5180/apex-formula-lab-AI/",
+  "report": [
+    {
+      "view": "main F2004",
+      "circuit": "suzuka",
+      "cameras": 4,
+      "rates": [
+        1,
+        4
+      ],
+      "timing": {
+        "frames": 90,
+        "median": 49.79999999999927,
+        "p95": 116.59999999999854
+      },
+      "metrics": "",
+      "hud": "SPEED\n154km/h\nLAP TIME\n0:25.082\nLATERAL\n0.96g\nLONGITUDINAL\n-2.29g"
+    },
+    {
+      "view": "main F2004",
+      "circuit": "spa",
+      "cameras": 4,
+      "rates": [
+        1,
+        4
+      ],
+      "timing": {
+        "frames": 90,
+        "median": 33.30000000000291,
+        "p95": 116.59999999999854
+      },
+      "metrics": "",
+      "hud": "SPEED\n114km/h\nLAP TIME\n0:39.359\nLATERAL\n1.43g\nLONGITUDINAL\n-1.68g"
+    },
+    {
+      "view": "main F2004",
+      "circuit": "monza",
+      "cameras": 4,
+      "rates": [
+        1,
+        4
+      ],
+      "timing": {
+        "frames": 90,
+        "median": 33.30000000000291,
+        "p95": 116.5
+      },
+      "metrics": "",
+      "hud": "SPEED\n73km/h\nLAP TIME\n0:37.352\nLATERAL\n0.38g\nLONGITUDINAL\n0.87g"
+    },
+    {
+      "view": "main mobile",
+      "geometry": {
+        "width": 390,
+        "scroll": 390
+      }
+    }
+  ],
+  "errors": []
+}

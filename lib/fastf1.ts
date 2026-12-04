@@ -55,8 +55,8 @@ export function historicalAtProgress(trace:HistoricalTrace,progress:number){
  return {t:a.t+(b.t-a.t)*u,speed:lerp(a.speed,b.speed,u),interval:b.t-a.t};
 }
 export function historicalPosition(trace:HistoricalTrace,time:number){
- const rows=trace.positions.filter(p=>p.x!==null&&p.y!==null);if(rows.length<2)return null;
- const [a,b,u]=bracket(rows,time,p=>p.t);if(time<rows[0].t||time>rows.at(-1)!.t||b.t-a.t>2)return null;
+ const rows=trace.positions;if(rows.length<2)return null;
+ const [a,b,u]=bracket(rows,time,p=>p.t);if(time<rows[0].t||time>rows.at(-1)!.t||b.t-a.t>2||a.x===null||a.y===null||b.x===null||b.y===null)return null;
  return {x:lerp(a.x,b.x,u)!,y:lerp(a.y,b.y,u)!};
 }
 export function traceQuality(t:HistoricalTrace,length:number){

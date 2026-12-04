@@ -1,0 +1,23 @@
+{
+  "report": [
+    {
+      "vehicle": "f2004",
+      "cameras": 4,
+      "rates": [
+        1,
+        4
+      ],
+      "seekPauseRestart": true
+    },
+    {
+      "vehicle": "sf26",
+      "cameras": 4,
+      "rates": [
+        1,
+        4
+      ],
+      "seekPauseRestart": true
+    }
+  ],
+  "errors": []
+}

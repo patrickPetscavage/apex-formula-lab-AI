@@ -1,0 +1,75 @@
+{
+  "browser": "158.0.8127.91",
+  "base": "http://127.0.0.1:5180/apex-formula-lab-AI/",
+  "report": [
+    {
+      "view": "atlas",
+      "venue": "Suzuka",
+      "cameras": 5,
+      "ghosts": 2,
+      "rates": [
+        1,
+        4
+      ],
+      "timing": {
+        "frames": 90,
+        "median": 16.700000000000728,
+        "p95": 33.30000000000109
+      }
+    },
+    {
+      "view": "atlas",
+      "venue": "Spa-Francorchamps",
+      "cameras": 5,
+      "ghosts": 2,
+      "rates": [
+        1,
+        4
+      ],
+      "timing": {
+        "frames": 90,
+        "median": 16.700000000000728,
+        "p95": 49.900000000001455
+      }
+    },
+    {
+      "view": "atlas",
+      "venue": "Monza",
+      "cameras": 5,
+      "ghosts": 2,
+      "rates": [
+        1,
+        4
+      ],
+      "timing": {
+        "frames": 90,
+        "median": 16.69999999999709,
+        "p95": 33.69999999999709
+      }
+    },
+    {
+      "view": "atlas",
+      "venue": "Circuit de Monaco",
+      "cameras": 5,
+      "ghosts": 2,
+      "rates": [
+        1,
+        4
+      ],
+      "timing": {
+        "frames": 90,
+        "median": 16.69999999999709,
+        "p95": 33.30000000000291
+      }
+    },
+    {
+      "view": "atlas SF26",
+      "timing": {
+        "frames": 90,
+        "median": 16.69999999999709,
+        "p95": 33.200000000004366
+      }
+    }
+  ],
+  "errors": []
+}

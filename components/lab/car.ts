@@ -95,7 +95,7 @@ export function createCar(ghost=false):CarRig{
  // Wheel assemblies share steering/camber pivots; only rotating members enter spin.
  for(const axle of ['front','rear'])for(const side of [-1,1]){
  const id=`${axle}-${side<0?'left':'right'}`,center=new THREE.Vector3(side*(axle==='front'?.735:.7025),.33,axle==='front'?-1.50:1.55);
- const steering=new THREE.Group(),tilt=new THREE.Group(),spin=new THREE.Group();steering.position.copy(center);group.add(steering);steering.add(tilt);tilt.add(spin);
+ const steering=new THREE.Group(),tilt=new THREE.Group(),spin=new THREE.Group();steering.name='car:steer-'+id;tilt.name='car:tilt-'+id;spin.name='car:spin-'+id;steering.position.copy(center);group.add(steering);steering.add(tilt);tilt.add(spin);
  for(const prefix of ['tire','rim','disc','hub','upright','caliper','duct','bearing','bell','bridge','arm']){
  const partId=`${prefix}-${id}`,g=parts.get(partId)!;const rotates=['tire','rim','disc','hub','bell'].includes(prefix);
  (rotates?spin:tilt).add(g);g.position.sub(center);g.userData.base=g.position.clone();wheelParts.add(partId);

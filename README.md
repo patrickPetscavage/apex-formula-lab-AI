@@ -2,9 +2,13 @@
 
 For the GitHub Pages website, follow [GITHUB_PAGES.md](GITHUB_PAGES.md) and use `pnpm build:pages`. The static entry retains Garage and adds Historical Data and Race Predictions through hash routes. Current vehicle/model details remain in [BUILD_3B.md](BUILD_3B.md).
 
+## Final motion and class-presentation pass — 3 December 2026
+
+Continuous render curves and deterministic cameras now cover the main, atlas, predicted and batch replays. Static telemetry charts no longer rebuild with every cursor update; replay cars are batched and the SF-26/batch canvases remain visible. Model Lab and numerical results are preserved. See [changes, measurements, camera coverage and remaining limits](docs/FINAL_MOTION_PASS.md).
+
 ## Browser-only data → test → ghost comparison — 17 November 2026
 
-Open **Predict & compare** for a guided four-step flow: load six real 2023–2024 OpenF1 races, hold out a later event, test or use the included evaluated regression, configure tire/pit plans and replay multiple ghosts. No terminal, Python, login or API key is needed. Physics setup experiments stay in **Physics circuits** and **Car & setup**. Ghost comparison is replay, not player-controlled driving. Advanced imports/exports and existing engineering workflows remain available. Data and derived starter artifacts are CC BY-NC-SA 4.0 for non-commercial educational use, separately from MIT software. See [workflow, methods, real-data evaluation, line fixes and verification](docs/USABILITY_2026.md).
+Open **Predict & compare** for a guided four-step flow: load fourteen real 2019–2024 OpenF1 and TracingInsights/FastF1 races, hold out a later event, test or use the included evaluated regression, configure tire/pit plans and replay multiple ghosts. No terminal, Python, login or API key is needed. Physics setup experiments stay in **Physics circuits** and **Car & setup**. Ghost comparison is replay, not player-controlled driving. Advanced imports/exports and existing engineering workflows remain available. Data and derived starter artifacts are CC BY-NC-SA 4.0 for non-commercial educational use, separately from MIT software. See [workflow, methods, real-data evaluation, line fixes and verification](docs/USABILITY_2026.md).
 
 ## Geographic circuits and graphics — 11 November 2026
 

@@ -1,3 +1,4 @@
+import {renderCurve} from './sim/renderMotion';
 import {referenceTrack,type CircuitId,type TrackPoint} from './sim/track';
 import {roadFrame} from './geospatial';
 import {sampleGhost,type GhostResult} from './racePrediction';
@@ -17,8 +18,7 @@ export function buildGhostPath(source:TrackPoint[]):GhostPath{
  let duration=0;for(let i=0;i<n;i++){nodes[i].t=duration;duration+=2*nodes[i].ds/(nodes[i].speed+nodes[(i+1)%n].speed);}return {nodes,length,duration,source};
 }
 export function ghostPath(id:CircuitId){if(!cache.has(id))cache.set(id,buildGhostPath(referenceTrack(id)));return cache.get(id)!;}
-function component(path:GhostPath,i:number,u:number,key:'x'|'y'|'z'){const a=path.nodes[(i+path.nodes.length-1)%path.nodes.length][key],b=path.nodes[i][key],c=path.nodes[(i+1)%path.nodes.length][key],d=path.nodes[(i+2)%path.nodes.length][key],m=(c-a)/2,v=(d-b)/2;return {value:(2*u**3-3*u*u+1)*b+(u**3-2*u*u+u)*m+(-2*u**3+3*u*u)*c+(u**3-u*u)*v,derivative:(6*u*u-6*u)*b+(3*u*u-4*u+1)*m+(-6*u*u+6*u)*c+(3*u*u-2*u)*v};}
-export function pathPose(path:GhostPath,station:number){const s=((station%path.length)+path.length)%path.length;let lo=0,hi=path.nodes.length-1;while(lo<hi){const m=(lo+hi+1)>>1;if(path.nodes[m].s<=s)lo=m;else hi=m-1;}const a=path.nodes[lo],b=path.nodes[(lo+1)%path.nodes.length],u=(s-a.s)/a.ds,x=component(path,lo,u,'x'),y=component(path,lo,u,'y'),z=component(path,lo,u,'z'),length=Math.hypot(x.derivative,z.derivative),curvature=a.curvature+(b.curvature-a.curvature)*u;return {x:x.value,y:y.value,z:z.value,index:lo,frame:{yaw:Math.atan2(x.derivative,z.derivative)+Math.PI,pitch:Math.atan2(y.derivative,length),forward:{x:x.derivative/length,z:z.derivative/length}},steer:Math.atan(3.35*curvature),curvature};}
+export function pathPose(path:GhostPath,station:number){const s=((station%path.length)+path.length)%path.length;let lo=0,hi=path.nodes.length-1;while(lo<hi){const m=(lo+hi+1)>>1;if(path.nodes[m].s<=s)lo=m;else hi=m-1;}const a=path.nodes[lo],u=(s-a.s)/a.ds,p=renderCurve(path.nodes,lo,u);return {...p,index:lo,frame:{yaw:p.heading+Math.PI,pitch:p.pitch,forward:{x:Math.sin(p.heading),z:Math.cos(p.heading)}},steer:Math.atan(3.35*p.curvature)};}
 // Time-density integration gives a continuous distance profile and exactly preserves each predicted lap duration.
 const profiles=new WeakMap<GhostPath,Map<string,{times:number[];total:number}>>();
 function profile(path:GhostPath,start:boolean,end:boolean){let variants=profiles.get(path);if(!variants){variants=new Map();profiles.set(path,variants);}const key=Number(start)+':'+Number(end);if(variants.has(key))return variants.get(key)!;const times=[0],n=path.nodes.length;

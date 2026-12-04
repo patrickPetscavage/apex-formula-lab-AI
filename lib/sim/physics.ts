@@ -27,9 +27,10 @@ export function simulate(setup:Setup, track:TrackPoint[]=TRACK,pathId='centerlin
  });
  return {circuitId:ACTIVE_CIRCUIT.id,trackVersion:ACTIVE_CIRCUIT.version,telemetry,gear:v.map(speed=>engine(speed).gear),path:track,pathId,speed:v,time,ax,ay,lapTime:time[n],sectors:[splits[0],splits[1]-splits[0],splits[2]-splits[1]],topSpeed:Math.max(...v)*3.6,setup:{...setup},iterations,residual};
 }
+const pathLengths=new WeakMap<TrackPoint[],number>();
 export function sampleLap(lap:Lap,t:number){
  const reference=lap.referencePath??(lap.circuitId?referenceTrack(lap.circuitId):TRACK);
- const path=lap.path??TRACK,length=path.reduce((sum,p)=>sum+p.ds,0);
+ const path=lap.path??TRACK;let length=pathLengths.get(path);if(length===undefined){length=path.reduce((sum,p)=>sum+p.ds,0);pathLengths.set(path,length);}
  const tt=Math.max(0,Math.min(t,lap.lapTime));let lo=0,hi=path.length;while(lo+1<hi){const m=(lo+hi)>>1;if(lap.time[m]<=tt)lo=m;else hi=m;}
  const i=lo,j=(i+1)%path.length,dt=tt-lap.time[i],v0=lap.speed[i],a=lap.ax[i];const u=Math.max(0,Math.min(1,(v0*dt+.5*a*dt*dt)/path[i].ds));const p=path[i],q=path[j];return {station:reference[i].s+reference[i].ds*u,y:p.y+(q.y-p.y)*u,pitch:Math.atan2(q.y-p.y,Math.hypot(q.x-p.x,q.z-p.z)),x:p.x+(q.x-p.x)*u,z:p.z+(q.z-p.z)*u,heading:Math.atan2(q.x-p.x,q.z-p.z),speed:(v0+a*dt)*3.6,s:p.s+p.ds*u,ax:a/9.81,ay:lap.ay[i]/9.81,i,u,progress:(p.s+p.ds*u)/length};
 }
